@@ -18,6 +18,22 @@
     }
   },
   {
+  "simplificado": "黯然失色",
+  "tradicional": "黯然失色",
+  "pinyin": "àn rán shī sè",
+  "significado_figurado": "Quedar eclipsado o perder atractivo, brillo o importancia al compararse con algo o alguien superior.",
+  "significado_literal": "Perder el color y quedar apagado.",
+  "frecuencia": 4,
+  "registro": "Neutro",
+  "equivalente_espanol": "Quedar eclipsado; quedarse en segundo plano.",
+  "sinonimos": [],
+  "ejemplo": {
+    "oracion": "和她的才华相比，其他人的表现都黯然失色。",
+    "pinyin": "Hé tā de cáihuá xiāngbǐ, qítā rén de biǎoxiàn dōu àn rán shī sè.",
+    "traduccion": "En comparación con su talento, las actuaciones de los demás quedaron eclipsadas."
+  }
+},
+  {
     "simplificado": "一不做，二不休",
     "tradicional": "一不做，二不休",
     "pinyin": "yī bù zuò, èr bù xiū",
