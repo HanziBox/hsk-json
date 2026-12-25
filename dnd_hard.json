@@ -73,6 +73,27 @@
             ],
             "translation": "Alguien te llamó, pero no sé quién fue."
         },
+                {
+            "words": [
+                { "hanzi": "最近", "pinyin": "zuìjìn" },
+                { "hanzi": "几", "pinyin": "jǐ" },
+                { "hanzi": "天", "pinyin": "tiān" },
+                { "hanzi": "我", "pinyin": "wǒ" },
+                { "hanzi": "一直", "pinyin": "yìzhí" },
+                { "hanzi": "都", "pinyin": "dōu" },
+                { "hanzi": "在", "pinyin": "zài" },
+                { "hanzi": "我", "pinyin": "wǒ" },
+                { "hanzi": "家", "pinyin": "jiā" },
+                { "hanzi": "附近", "pinyin": "fùjìn" },
+                { "hanzi": "的", "pinyin": "de" },
+                { "hanzi": "一", "pinyin": "yì" },
+                { "hanzi": "家", "pinyin": "jiā" },
+                { "hanzi": "小", "pinyin": "xiǎo" },
+                { "hanzi": "工厂", "pinyin": "gōngchǎng" },
+                { "hanzi": "工作", "pinyin": "gōngzuò" }
+            ],
+            "translation": "Estos últimos días he estado trabajando en una pequeña fábrica cerca de mi casa."
+        },
         {
             "words": [
                 { "hanzi": "我", "pinyin": "wǒ" },
