@@ -18,6 +18,22 @@
     }
   },
   {
+  "simplificado": "根深蒂固",
+  "tradicional": "根深蒂固",
+  "pinyin": "gēn shēn dì gù",
+  "significado_figurado": "Estar profundamente arraigado; tener ideas, costumbres o hábitos muy asentados.",
+  "significado_literal": "Las raíces son profundas y la base es sólida.",
+  "frecuencia": 5,
+  "registro": "Neutro",
+  "equivalente_espanol": "Estar profundamente arraigado; estar muy arraigado.",
+  "sinonimos": [],
+  "ejemplo": {
+    "oracion": "这种观念在当地人的心中根深蒂固，很难改变。",
+    "pinyin": "Zhè zhǒng guānniàn zài dāngdì rén de xīnzhōng gēn shēn dì gù, hěn nán gǎibiàn.",
+    "traduccion": "Esta idea está profundamente arraigada en la mentalidad de la población local y es difícil de cambiar."
+  }
+},
+  {
   "simplificado": "怀恨在心",
   "tradicional": "懷恨在心",
   "pinyin": "huái hèn zài xīn",
