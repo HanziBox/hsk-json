@@ -18,6 +18,22 @@
     }
   },
   {
+  "simplificado": "怀恨在心",
+  "tradicional": "懷恨在心",
+  "pinyin": "huái hèn zài xīn",
+  "significado_figurado": "Guardar rencor o resentimiento hacia alguien, sin olvidarlo.",
+  "significado_literal": "Llevar el odio o el resentimiento dentro del corazón.",
+  "frecuencia": 4,
+  "registro": "Neutro",
+  "equivalente_espanol": "Guardar rencor, tener algo clavado.",
+  "sinonimos": [],
+  "ejemplo": {
+    "oracion": "他一直怀恨在心，始终没有原谅伤害过他的人。",
+    "pinyin": "Tā yìzhí huái hèn zài xīn, shǐzhōng méiyǒu yuánliàng shānghài guò tā de rén.",
+    "traduccion": "Siempre guardó rencor y nunca perdonó a la persona que lo había herido."
+  }
+},
+  {
   "simplificado": "黯然失色",
   "tradicional": "黯然失色",
   "pinyin": "àn rán shī sè",
